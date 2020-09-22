@@ -43,7 +43,7 @@ After cloning the project with `git clone https://github.com/PlanetConectus/Loop
 ## Start launching the apps
  
 in this project we tried to reduce complexity for you to get both the frontend server and the backend server in the same local machine to do this we force the binding port for the Loopback4 server to `3001`
-in the `src/index.ts` file this is because you cant bind tow processes to the some `[IP:PORT]` in our case we use the IP `127.0.0.1`  it's known as `localhost`   , this modification will prevent `CORS blocks` by you navigator,to solve this problem we use the integrated node proxy by adding this line  in the `package.json` file
+in the `LoopBack4ReactAdminExample/BackendLoopbackV4/ecommerce/src/index.ts` file this is because you cant bind two processes to the same `[IP:PORT]` in our case we use the binding IP is `127.0.0.1`  it's known as `localhost`   , this modification will prevent `CORS blocks` by you navigator,to solve this problem we use the integrated node proxy by adding this line  in the 
 
 
 
