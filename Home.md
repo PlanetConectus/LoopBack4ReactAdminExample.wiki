@@ -6,4 +6,6 @@ This is a sample with a React Admin and Loopback4 to implement Crud operations o
 
 ## installation 
 
+### node packages
+
 After cloning the project with `git clone https://github.com/PlanetConectus/LoopBack4ReactAdminExample.git` you get inside the `ecommerce` folder in both `Frontreactadmin` and `BackendLoopbackV4` folders and install the node packages with the commande `npm install`,
