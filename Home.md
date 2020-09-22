@@ -11,5 +11,8 @@ This is a sample with a React Admin and Loopback4 to implement Crud operations o
 After cloning the project with `git clone https://github.com/PlanetConectus/LoopBack4ReactAdminExample.git` get inside the `ecommerce` folder in both `Frontreactadmin` and `BackendLoopbackV4` folders and install the node packages with the commande `npm install`.
 
 ### Setting up mongoDb 
-Please install mongoDb from the official website `https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/` you can follow the guide to get the final release `MongoDB 4.4`
+install mongoDb from the official website `https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/` and follow the guide to get the final release `MongoDB 4.4`
+
+### Setting up mongodb Complass
+install mongodb Compass from the official website `https://www.mongodb.com/try/download/compass` and follow instructions to get it on your local machine.
 
