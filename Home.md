@@ -47,7 +47,8 @@ in the `LoopBack4ReactAdminExample/BackendLoopbackV4/ecommerce/src/index.ts` fil
 
 ### Start the servers
 
-after setting the changes that we mention in the previous section we start turning the servers and discover how easy is to `create` and `modify` or `delete` a `product` or a `user`.
+after setting the changes that we mention in the previous section we start turning the servers and discover how easy is to `create` and `modify` or `delete` a `product` or a `user`
+
 
 1. get in `LoopBack4ReactAdminExample/BackendLoopbackV4/ecommerce` and run the command `npm start`
 
@@ -71,7 +72,27 @@ Note that the development build is not optimized.
 To create a production build, use npm run build.
 
 ```
+3. copy this link `http://localhost:3000` to your browser to get in the react admin app and start managing the `products` and `users`.
 
+
+### The application file app.js
+
+in the react admin application the  `src/app.js` is exported to the entry point `src/index.js` where node start resolving and mapping the `imports` and `exports`, look at the top of the `index.js` file to see the import of `app.js`:
+
+```ruby
+import React from 'react';
+import ReactDOM from 'react-dom';
+import './index.css';
+import App from './App';
+import * as serviceWorker from './serviceWorker';
+```
+inside the `app.js `you will find all what you want to know about how the application resolve the 
+the items from APIs by importing the module `react-admin-loopback4-adapted` and instantiate an object from  
+the `lb4Provider` that takes as a @param the url to the backend server `http://localhost:3001`:
+```ruby
+const dataProvider = lb4Provider('http://localhost:3001');
+```
+**note** the 
 
 
 
