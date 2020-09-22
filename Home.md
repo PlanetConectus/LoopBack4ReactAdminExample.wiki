@@ -6,6 +6,6 @@ This is a sample with a React Admin BackOffice and Loopback4 Backend to implemen
 
 ## installation 
 
-After cloning the project with `git clone https://github.com/PlanetConectus/LoopBack4ReactAdminExample.git` you can 
+After cloning the project with `git clone https://github.com/PlanetConectus/LoopBack4ReactAdminExample.git` you can get inside the `ecommerce` folder and install the packages with the commande `npm install`
 
 
