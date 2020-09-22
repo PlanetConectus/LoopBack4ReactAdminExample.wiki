@@ -8,13 +8,16 @@ This is a sample with a React Admin and Loopback4 to implement Crud operations o
 
 ### install node v12.18.3 with nvm 
 follow the instructions to get node in your local machine
-`sudo apt install curl`
-`curl https://raw.githubusercontent.com/creationix/nvm/master/install.sh | bash`
-`source ~/.profile ` 
-`nvm install v12.18.3`
+`sudo apt install curl`,
+`curl https://raw.githubusercontent.com/creationix/nvm/master/install.sh | bash`,
+`source ~/.profile ` ,
+`nvm install v12.18.3`,
 `nvm use v12.18.3`
 
-### node packages
+### install npm
+ install the node package manager `npm`  with the command `sudo apt install npm`
+
+### install the packages
 
 After cloning the project with `git clone https://github.com/PlanetConectus/LoopBack4ReactAdminExample.git` get inside the `ecommerce` folder in both `Frontreactadmin` and `BackendLoopbackV4` folders and install the node packages with the commande `npm install`.
 
