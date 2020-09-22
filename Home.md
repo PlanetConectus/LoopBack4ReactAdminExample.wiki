@@ -50,6 +50,26 @@ in the `LoopBack4ReactAdminExample/BackendLoopbackV4/ecommerce/src/index.ts` fil
 after setting the changes that we mention in the previous section we start turning the servers and discover how easy is to `create` and `modify` or `delete` a `product` or a `user`.
 
 1. get in the `LoopBack4ReactAdminExample/Frontreactadmin/ecommerce` and run the command `npm start`
+```ruby
+Compiled successfully!
+
+You can now view ecommerce in the browser.
+
+  Local:            http://localhost:3000
+  On Your Network:  http://172.18.25.22:3000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+```
+2. get in `LoopBack4ReactAdminExample/BackendLoopbackV4/ecommerce` and run the command `npm start`
+
+``` ruby
+> node -r source-map-support/register .
+
+Server is running at http://[::1]:3001
+Try http://[::1]:3001/ping
+```
 
 
 
